@@ -1,0 +1,17 @@
+[SYSTEM] alise joined the room
+[SYSTEM] suhara joined the room
+suhara: hi
+alise: hello
+[SYSTEM] suhara left the room
+[SYSTEM] alise left the room
+[SYSTEM] suhara joined the room
+[SYSTEM] jessy joined the room
+[SYSTEM] lily joined the room
+lily: hi
+jessy: hi
+suhara: helloo
+jessy: how are you
+lily: nothing dr
+suhara: eating
+jessy: he heeeee
+lily: good good
